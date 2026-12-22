@@ -3479,8 +3479,8 @@ body {
   bottom: 0px;
   top: auto;
   left: 0;
-  width: 130px;
-  height: 92px;
+  width: 135px;
+  height: 94px;
   cursor: pointer;
   pointer-events: all;
   user-select: none;
@@ -3500,8 +3500,8 @@ body {
 .eagle-flight-wrapper,
 .dog-flight-wrapper {
   position: relative;
-  width: 130px;
-  height: 92px;
+  width: 135px;
+  height: 94px;
   transform-origin: bottom center;
 }
 
@@ -3513,18 +3513,45 @@ body {
   overflow: visible;
 }
 
+/* 4-Frame Walking Sprite Viewport */
+.dog-sprite-viewport {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.dog-sprite-img {
+  width: 400%;
+  height: 100%;
+  max-width: none;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+
+#eagle-pet-container.active .dog-sprite-img {
+  animation: bo-kyar-walk 0.62s steps(4, end) infinite;
+}
+
+@keyframes bo-kyar-walk {
+  from { transform: translateX(0%); }
+  to   { transform: translateX(-100%); }
+}
+
 /* Mobile responsive sizing for the grounded walking dog */
 @media (max-width: 600px) {
   #eagle-pet.soaring-eagle,
   #eagle-pet.funny-dog {
-    width: 105px;
+    width: 108px;
     height: 75px;
     bottom: 0px;
     top: auto;
   }
   .eagle-flight-wrapper,
   .dog-flight-wrapper {
-    width: 105px;
+    width: 108px;
     height: 75px;
   }
   #eagle-toggle-btn,
