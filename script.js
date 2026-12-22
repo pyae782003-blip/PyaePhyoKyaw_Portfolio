@@ -112,12 +112,12 @@ function initTypingEffect() {
   if (!typingEl) return;
 
   const phrases = [
-    'AI Content Creator & Video Innovator',
-    'Kling AI, Higgsfield AI & Flow AI Production',
-    'Conversational AI Architecture',
-    'Founder of Visionary Burma',
-    'Double Degree Scholar (UCLan & Kasem Bundit)',
-    'Strategic AI Integration & Multi-Model Workflows'
+    'AI Content Creator',
+    'Generative Video & Kling AI Production',
+    'AI Architecture & Conversational Engineering',
+    'Creative Design (Figma, Canva & CapCut)',
+    'Double Degree Graduate (First Class Honours)',
+    'Strategic AI Integration & Workflows'
   ];
 
   let phraseIndex = 0;
@@ -279,52 +279,51 @@ function initAiChatSimulator() {
 
   // Preset knowledge base about Peter
   const knowledge = {
-    education: `🎓 <strong>Academic Credentials &amp; Degrees:</strong><br>
-    • <strong>Double Degree Scholar (Final Year):</strong><br>
-      - B.Sc. in Business Computing and Information Systems (University of Central Lancashire, UK)<br>
-      - Bachelor's in Digital Innovation Technology (Kasem Bundit University, Thailand)<br>
-    • <strong>NCC Level 5 Diploma:</strong> Strategy First University (2024-2025) — <strong>GPA: 4.0 / 4.0 (Distinction)</strong><br>
-    • <strong>NCC Level 4 Diploma:</strong> Strategy First University (2023-2024) — <strong>GPA: 3.87 / 4.0</strong><br>
-    • <strong>GED:</strong> Crown Education (Completed March 30, 2023)`,
+    education: `🎓 <strong>Academic Credentials &amp; Degrees (Completed Double Degree):</strong><br>
+    • <strong>B.Sc. Business Computing &amp; Information Systems:</strong> University of Central Lancashire — <strong>First Class Honours</strong><br>
+    • <strong>Bachelor in Digital Innovation Technology (DTI):</strong> Kasem Bundit University — <strong>GPA 3.51 / 4.0</strong><br>
+    • <strong>NCC Level 5 Diploma:</strong> Strategy First University (2024–2025) — <strong>GPA 4.0 / 4.0</strong><br>
+    • <strong>NCC Level 4 Diploma:</strong> Strategy First University (2023–2024) — <strong>GPA 3.87 / 4.0</strong><br>
+    • <strong>General Educational Development (GED):</strong> Crown Education (2022–2023) — Completed 30 March 2023`,
 
-    visionary: `🎬 <strong>Visionary Burma &amp; Generative Video:</strong><br>
-    Peter is the Founder of <strong>Visionary Burma</strong> and an experienced <strong>AI Content Creator</strong> leveraging top video models including <strong>Kling AI, Higgsfield AI, Flow AI, Runway, and Luma</strong> to engineer:<br>
-    • High-conversion commercial advertisements<br>
-    • Immersive multimedia music video narratives<br>
-    • Deep cultural, narrative, and conceptual visual storytelling<br>
-    You can explore the live community showcase on Facebook: <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" style="color:#ff2442;text-decoration:underline;">Visionary Burma Live Link</a>`,
+    studio: `🎬 <strong>Experience &amp; Generative Video Production:</strong><br>
+    • <strong>AI Content Creator · Burmese AI Studio (3 months):</strong> Produced AI-generated content for the studio, applying generative video and visual tools within a collaborative creative workflow.<br>
+    • <strong>Kling AI Visual Production:</strong> Produces story videos, high-conversion advertisements, and immersive music-video narratives.<br>
+    • <strong>Portfolio:</strong> <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" style="color:#ff2442;text-decoration:underline;">https://pyaephyokyaw2026.netlify.app/</a>`,
 
-    skills: `🤖 <strong>Technical Stack &amp; Models Mastered:</strong><br>
-    • <strong>AI Video Generators:</strong> Kling AI, Higgsfield AI, Flow AI, Runway Gen-3, Luma Dream Machine, prompt cinema, narrative storyboards<br>
-    • <strong>LLMs &amp; Chatbot Architecture:</strong> Gemini, Claude, ChatGPT, DeepSeek, Custom Prompt Chains, RAG orchestration<br>
-    • <strong>Creative Tooling:</strong> Figma, CapCut Pro, Canva<br>
-    • <strong>Soft Skills:</strong> Agile Project Management, Team Leadership, Time Management (balancing double degree + founder duties with 4.0 GPA)`,
+    skills: `🤖 <strong>Technical &amp; Soft Skills:</strong><br>
+    • <strong>AI Architecture &amp; Conversational Engineering:</strong> Building custom chatbots with Gemini, ChatGPT, Claude, and DeepSeek for seamless user interaction and automation.<br>
+    • <strong>Generative Video &amp; Visual Production:</strong> Kling AI for story videos, high-conversion advertisements, and immersive music-video narratives.<br>
+    • <strong>Creative Design &amp; Multimedia Tooling:</strong> Expert in Figma, Canva, and CapCut.<br>
+    • <strong>Strategic AI Integration &amp; Workflows:</strong> Orchestrating emerging technologies and creative workflows.<br>
+    • <strong>Soft Skills:</strong> Project Management, Teamwork, Time Management, Leadership, Effective Communication, Critical Thinking.<br>
+    • <strong>Languages:</strong> Myanmar (Native), English (Intermediate).`,
 
     contact: `📬 <strong>Direct Contact Channels:</strong><br>
-    • <strong>Phone / WhatsApp:</strong> +66 98 795 9883<br>
+    • <strong>Phone:</strong> +66 98 795 9883<br>
     • <strong>Email:</strong> pyae782003@gmail.com<br>
     • <strong>Telegram:</strong> <a href="https://t.me/Pyae_Phyo_2003" target="_blank" style="color:#ff2442;">@Pyae_Phyo_2003</a><br>
-    • <strong>Location:</strong> Kasem Bundit University Dormitory, Minburi, Bangkok, Thailand.<br>
-    Peter is actively open to AI architecture consulting, creative collaborations, and enterprise generative initiatives!`
+    • <strong>Address:</strong> The Origin Interchange 209, Bangkok, Thailand<br>
+    • <strong>Portfolio:</strong> <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" style="color:#ff2442;">pyaephyokyaw2026.netlify.app</a>`
   };
 
   function getAiResponse(userText) {
     const q = userText.toLowerCase();
 
-    if (q.includes('edu') || q.includes('degree') || q.includes('gpa') || q.includes('university') || q.includes('uclan') || q.includes('school')) {
+    if (q.includes('edu') || q.includes('degree') || q.includes('gpa') || q.includes('university') || q.includes('uclan') || q.includes('school') || q.includes('honour')) {
       return knowledge.education;
     }
-    if (q.includes('visionary') || q.includes('burma') || q.includes('video') || q.includes('kling') || q.includes('ad') || q.includes('music')) {
-      return knowledge.visionary;
+    if (q.includes('burmese') || q.includes('studio') || q.includes('experience') || q.includes('work') || q.includes('video') || q.includes('kling') || q.includes('ad') || q.includes('music') || q.includes('portfolio')) {
+      return knowledge.studio;
     }
-    if (q.includes('skill') || q.includes('model') || q.includes('gemini') || q.includes('claude') || q.includes('deepseek') || q.includes('chatgpt') || q.includes('tech') || q.includes('figma')) {
+    if (q.includes('skill') || q.includes('model') || q.includes('gemini') || q.includes('claude') || q.includes('deepseek') || q.includes('chatgpt') || q.includes('tech') || q.includes('figma') || q.includes('canva') || q.includes('capcut') || q.includes('lang')) {
       return knowledge.skills;
     }
-    if (q.includes('contact') || q.includes('hire') || q.includes('email') || q.includes('phone') || q.includes('telegram') || q.includes('reach') || q.includes('talk')) {
+    if (q.includes('contact') || q.includes('hire') || q.includes('email') || q.includes('phone') || q.includes('telegram') || q.includes('reach') || q.includes('talk') || q.includes('address') || q.includes('location')) {
       return knowledge.contact;
     }
 
-    return `Thank you for asking! Peter specializes in <strong>AI Conversational Architecture</strong> (Gemini, Claude, GPT, DeepSeek), <strong>Generative Video Production</strong> with Kling AI, and leads <strong>Visionary Burma</strong>. He holds a <strong>4.0 GPA</strong> and is currently completing his double degree in Bangkok. Feel free to ask about his education, projects, or how to get in touch!`;
+    return `Thank you for asking! Peter is an experienced <strong>AI Content Creator</strong> based in Bangkok, Thailand with a completed double degree (<strong>First Class Honours</strong> at University of Central Lancashire &amp; <strong>GPA 3.51/4.0</strong> in DTI at Kasem Bundit University). He worked at <strong>Burmese AI Studio</strong> and specializes in <strong>Kling AI</strong> video production and custom chatbots (Gemini, ChatGPT, Claude, DeepSeek). Feel free to ask about his education, experience, skills, or contact info!`;
   }
 
   function appendMessage(sender, htmlContent) {
@@ -404,32 +403,32 @@ function initProjectModals() {
   if (!modal || !closeBtn || !modalContent) return;
 
   const projectData = {
-    visionary: {
-      title: 'Visionary Burma — Generative AI Storytelling & Ad Agency',
-      image: 'assets/img/visionary_burma_logo.jpg',
+    studio: {
+      title: 'AI Content Creator — Burmese AI Studio (3 Months)',
+      image: 'assets/img/kling_video.jpg',
       content: `
-        <div style="margin-bottom: 20px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,36,66,0.3); background: #fff; text-align: center; max-height: 320px;">
-          <img src="assets/img/visionary_burma_logo.jpg" style="max-height: 320px; width: auto; max-width: 100%; display: inline-block; object-fit: contain;" alt="Visionary Burma Official Logo">
+        <div style="margin-bottom: 20px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,36,66,0.3);">
+          <img src="assets/img/kling_video.jpg" style="width: 100%; display: block;" alt="Burmese AI Studio Content Production">
         </div>
-        <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 10px;">Executive Overview</h4>
+        <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 10px;">Experience Overview</h4>
         <p style="color: #9aa1b5; margin-bottom: 16px; line-height: 1.7;">
-          <strong>Visionary Burma</strong> is founded by Pyae Phyo Kyaw (Peter) to bridge high-end generative AI media production with commercial business storytelling. Operating out of Bangkok, Peter directs AI-driven video campaigns, cinematic advertisements, and culturally rich visual narratives.
+          Worked as an <strong>AI Content Creator</strong> at <strong>Burmese AI Studio</strong> for 3 months, producing AI-generated content for the studio by applying generative video and visual tools within a collaborative creative workflow.
         </p>
-        <h4 style="font-size: 1.1rem; color: #fff; margin-bottom: 10px;">Core Production Pillars:</h4>
+        <h4 style="font-size: 1.1rem; color: #fff; margin-bottom: 10px;">Core Contributions:</h4>
         <ul style="color: #f1f3f9; padding-left: 20px; margin-bottom: 20px; line-height: 1.8;">
-          <li><strong>Generative Video with Kling AI:</strong> Generating complex character motions, camera panning, and cinematic lighting prompts.</li>
-          <li><strong>Commercial Video Ads:</strong> High-conversion promo spots tailored for social engagement and digital brands.</li>
-          <li><strong>Audio-Visual Synchronization:</strong> Multi-track timeline assembly in CapCut and soundscape balancing.</li>
+          <li><strong>AI-Generated Content:</strong> Created engaging generative video and visual assets tailored to studio briefs.</li>
+          <li><strong>Generative Video &amp; Visual Tooling:</strong> Applied Kling AI, Figma, Canva, and CapCut across end-to-end production.</li>
+          <li><strong>Collaborative Workflow:</strong> Worked closely with creative teammates to balance technical precision with innovative aesthetics.</li>
         </ul>
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
-            <i class="fa-brands fa-facebook-f"></i> Open Live Facebook Showcase
+          <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
+            <i class="fa-solid fa-globe"></i> View Portfolio
           </a>
         </div>
       `
     },
     architecture: {
-      title: 'Conversational AI Architecture & Multi-LLM Orchestration',
+      title: 'AI Architecture & Conversational Engineering',
       image: 'assets/img/ai_architecture.jpg',
       content: `
         <div style="margin-bottom: 20px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,36,66,0.3);">
@@ -437,13 +436,13 @@ function initProjectModals() {
         </div>
         <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 10px;">Architectural Highlights</h4>
         <p style="color: #9aa1b5; margin-bottom: 16px; line-height: 1.7;">
-          A scalable multi-model routing system architected by Peter. This architecture intelligently balances request latency, context depth, and cost efficiency by distributing conversational tasks across Gemini, Claude, ChatGPT, and DeepSeek.
+          Building custom chatbots with <strong>Gemini, ChatGPT, Claude, and DeepSeek</strong> for seamless user interaction and workflow automation, balancing technical precision with practical business impact.
         </p>
         <h4 style="font-size: 1.1rem; color: #fff; margin-bottom: 10px;">Key Engineering Features:</h4>
         <ul style="color: #f1f3f9; padding-left: 20px; margin-bottom: 20px; line-height: 1.8;">
-          <li><strong>Dynamic Query Router:</strong> Real-time intent classification to direct mathematical/code queries to DeepSeek and reasoning/creative tasks to Claude and Gemini.</li>
-          <li><strong>Knowledge Base (RAG):</strong> Grounding conversational agents with custom vector embeddings to eliminate hallucinations.</li>
-          <li><strong>Context Persistence:</strong> Multi-turn session state management with sub-50ms query routing response.</li>
+          <li><strong>Multi-Model Chatbot Engineering:</strong> Orchestrating Gemini, ChatGPT, Claude, and DeepSeek for reliable, context-aware conversations.</li>
+          <li><strong>Strategic AI Workflows:</strong> Connecting emerging AI tools into automated creative and operational pipelines.</li>
+          <li><strong>Seamless User Interaction:</strong> Designing responsive, structured conversational experiences that solve business challenges.</li>
         </ul>
         <a href="#contact" class="btn-primary-glow btn-sm" onclick="document.getElementById('project-modal').classList.remove('open')">
           <i class="fa-regular fa-envelope"></i> Inquire About Custom Chatbot Architecture
@@ -451,25 +450,24 @@ function initProjectModals() {
       `
     },
     kling: {
-      title: 'Multi-Model AI Video Suite: Kling AI, Higgsfield AI & Flow AI',
+      title: 'Generative Video & Visual Production — Kling AI',
       image: 'assets/img/kling_video.jpg',
       content: `
         <div style="margin-bottom: 20px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,36,66,0.3);">
-          <img src="assets/img/kling_video.jpg" style="width: 100%; display: block;" alt="AI Video Production Reel">
+          <img src="assets/img/kling_video.jpg" style="width: 100%; display: block;" alt="Kling AI Video Production">
         </div>
         <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 10px;">Creative Workflow &amp; Methodology</h4>
         <p style="color: #9aa1b5; margin-bottom: 16px; line-height: 1.7;">
-          As an <strong>AI Content Creator</strong>, Peter leverages state-of-the-art diffusion and video foundation models—including <strong>Kling AI, Higgsfield AI, Flow AI, Runway Gen-3, and Luma Dream Machine</strong>—to produce consistent character animations, cinematic camera sweeps, dynamic lighting, and brand-tailored visual narratives.
+          Using <strong>Kling AI</strong> to produce story videos, high-conversion advertisements, and immersive music-video narratives, backed by expert creative design and multimedia tooling in <strong>Figma, Canva, and CapCut</strong>.
         </p>
-        <h4 style="font-size: 1.1rem; color: #fff; margin-bottom: 10px;">Capabilities &amp; Supported AI Video Generators:</h4>
+        <h4 style="font-size: 1.1rem; color: #fff; margin-bottom: 10px;">Production Capabilities:</h4>
         <ul style="color: #f1f3f9; padding-left: 20px; margin-bottom: 20px; line-height: 1.8;">
-          <li><strong>Higgsfield AI &amp; Kling AI:</strong> Complex character consistency, realistic fluid physics, and prompt cinema motion control.</li>
-          <li><strong>Flow AI &amp; Runway Gen-3:</strong> High-conversion advertising hooks, dynamic transitions, and viral visual effects.</li>
-          <li><strong>Creative Post-Production:</strong> Rapid concept styling in Figma and Canva, followed by precision multi-track timeline pacing and sound design in CapCut Pro.</li>
-          <li><strong>Commercial Deliverables:</strong> Formatted for 16:9 widescreen cinema and 9:16 high-conversion mobile advertisements.</li>
+          <li><strong>Story Videos &amp; Music-Video Narratives:</strong> Crafting immersive, AI-driven digital storytelling with consistent visuals.</li>
+          <li><strong>High-Conversion Advertisements:</strong> Producing visually compelling commercial content tailored for engagement.</li>
+          <li><strong>Design &amp; Post-Production:</strong> Turning complex ideas into polished deliverables with Figma, Canva, and CapCut.</li>
         </ul>
-        <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
-          <i class="fa-solid fa-play"></i> Watch Recent Reels on Facebook
+        <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
+          <i class="fa-solid fa-globe"></i> Visit Portfolio
         </a>
       `
     }
@@ -619,10 +617,10 @@ function initEaglePet() {
     "Waddle waddle! 🐾 Normal dog on a normal walk!",
     "Sniff sniff... 🐶 Smelling some clean AI code!",
     "Arf! 🐶 Walking along Peter's awesome portfolio!",
-    "Bork bork! 🐶 Double degree finalist in Bangkok! 🎓🐾",
+    "Bork bork! 🐶 Double degree graduate with First Class Honours! 🎓🐾",
     "Click me for a happy acrobatic backflip! 🐶✨",
     "Did somebody say prompt engineering?! *pant pant* 🐶👅",
-    "Visionary Burma has the crispiest AI treats! 🦴🎬",
+    "Burmese AI Studio & Kling AI have the crispiest treats! 🦴🎬",
     "10/10 good boy on walking duty! 🐶💖",
     "Bork! 🐶 Feel free to chat with Peter's AI Chat Simulator! 💬"
   ];
