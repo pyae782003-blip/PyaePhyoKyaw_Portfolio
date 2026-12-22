@@ -289,7 +289,7 @@ function initAiChatSimulator() {
     studio: `🎬 <strong>Experience &amp; Generative Video Production:</strong><br>
     • <strong>AI Content Creator · Burmese AI Studio (3 months):</strong> Produced AI-generated content for the studio, applying generative video and visual tools within a collaborative creative workflow.<br>
     • <strong>Kling AI Visual Production:</strong> Produces story videos, high-conversion advertisements, and immersive music-video narratives.<br>
-    • <strong>Portfolio:</strong> <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" style="color:#ff2442;text-decoration:underline;">https://pyaephyokyaw2026.netlify.app/</a>`,
+    • <strong>Portfolio:</strong> <a href="https://pyaephyokyawportfolio.vercel.app/" target="_blank" style="color:#ff2442;text-decoration:underline;">https://pyaephyokyawportfolio.vercel.app/</a>`,
 
     skills: `🤖 <strong>Technical &amp; Soft Skills:</strong><br>
     • <strong>AI Architecture &amp; Conversational Engineering:</strong> Building custom chatbots with Gemini, ChatGPT, Claude, and DeepSeek for seamless user interaction and automation.<br>
@@ -304,7 +304,7 @@ function initAiChatSimulator() {
     • <strong>Email:</strong> pyae782003@gmail.com<br>
     • <strong>Telegram:</strong> <a href="https://t.me/Pyae_Phyo_2003" target="_blank" style="color:#ff2442;">@Pyae_Phyo_2003</a><br>
     • <strong>Address:</strong> The Origin Interchange 209, Bangkok, Thailand<br>
-    • <strong>Portfolio:</strong> <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" style="color:#ff2442;">pyaephyokyaw2026.netlify.app</a>`
+    • <strong>Portfolio:</strong> <a href="https://pyaephyokyawportfolio.vercel.app/" target="_blank" style="color:#ff2442;">pyaephyokyawportfolio.vercel.app</a>`
   };
 
   function getAiResponse(userText) {
@@ -421,7 +421,7 @@ function initProjectModals() {
           <li><strong>Collaborative Workflow:</strong> Worked closely with creative teammates to balance technical precision with innovative aesthetics.</li>
         </ul>
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
+          <a href="https://pyaephyokyawportfolio.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
             <i class="fa-solid fa-globe"></i> View Portfolio
           </a>
         </div>
@@ -466,7 +466,7 @@ function initProjectModals() {
           <li><strong>High-Conversion Advertisements:</strong> Producing visually compelling commercial content tailored for engagement.</li>
           <li><strong>Design &amp; Post-Production:</strong> Turning complex ideas into polished deliverables with Figma, Canva, and CapCut.</li>
         </ul>
-        <a href="https://pyaephyokyaw2026.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
+        <a href="https://pyaephyokyawportfolio.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
           <i class="fa-solid fa-globe"></i> Visit Portfolio
         </a>
       `
@@ -787,21 +787,14 @@ function initEaglePet() {
     }, 800);
   }
 
-  // Auto-start funny dog on the ground so user immediately sees the companion
-  setTimeout(() => {
-    if (!isLive) {
-      startSoaringEagle(true);
-    }
-  }, 800);
-
-  // Toggle funny dog on button click or touch
+  // Start hidden by default; only show and walk the dog when the toggle button is clicked
   function toggleDogWalk(e) {
     if (e) {
       e.preventDefault();
       e.stopPropagation();
     }
     if (!isLive) {
-      startSoaringEagle(false);
+      startSoaringEagle(true);
     } else {
       stopSoaringEagle();
     }
