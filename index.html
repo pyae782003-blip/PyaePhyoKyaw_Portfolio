@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pyae Phyo Kyaw (Peter) | AI Creator & Digital Innovator Portfolio</title>
+  <meta name="description" content="Portfolio of Pyae Phyo Kyaw (Peter) - Founder of Visionary Burma, AI Creator, Conversational Architect & Double Degree Scholar in Bangkok, Thailand.">
+  <meta name="keywords" content="Pyae Phyo Kyaw, Peter, Visionary Burma, AI Creator, Prompt Engineer, Kling AI, Conversational AI, Kasem Bundit University, Central Lancashire">
+  <meta name="author" content="Pyae Phyo Kyaw">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <!-- Dynamic Particle Canvas -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Glowing Ambient Accents -->
+  <div class="glow-orb glow-top-left"></div>
+  <div class="glow-orb glow-mid-right"></div>
+  <div class="glow-orb glow-bottom-left"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" id="brand-logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-name">PPK</span>
+        <span class="logo-bracket">]</span>
+        <span class="logo-alias">PETER</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#interactive-chat" class="nav-item">AI Chat</a>
+        <a href="#contact" class="nav-item">Contact</a>
+        <a href="assets/cv/Pyae_Phyo_Kyaw_Peter_CV.pdf" download="Pyae_Phyo_Kyaw_Peter_CV.pdf" class="nav-item mobile-only-nav-item">
+          <i class="fa-solid fa-file-arrow-down text-red"></i> Download CV (PDF)
+        </a>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop"></div>
+
+      <div class="nav-actions">
+        <a href="assets/cv/Pyae_Phyo_Kyaw_Peter_CV.pdf" download="Pyae_Phyo_Kyaw_Peter_CV.pdf" class="btn-cv-download desktop-only-btn" id="download-cv-btn" title="Download Official CV (PDF)">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Download CV</span>
+        </a>
+        <a href="#contact" class="btn-primary-glow" id="nav-contact-btn">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="menu-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <img src="assets/img/visionary_burma_logo.jpg" alt="Visionary Burma Logo" class="hero-badge-logo">
+            <span class="pulse-indicator"></span>
+            <span class="badge-text">Founder, Visionary Burma • Available for AI Innovation</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="greeting">Hello, I'm</span>
+            <span class="full-name">PYAE PHYO KYAW</span>
+            <span class="nickname-pill">PETER</span>
+          </h1>
+
+          <div class="hero-typing-wrapper">
+            <span class="typing-prefix">Specialized in: </span>
+            <span class="typing-text" id="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            Final-year double degree student in <strong>Digital Innovation Technology</strong> (Kasem Bundit University) &amp; 
+            <strong>Business Computing and Information Systems</strong> (University of Central Lancashire). 
+            Merging deep technical architecture with high-impact generative art, custom chatbots, and cinematic storytelling.
+          </p>
+
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn-primary-glow btn-lg" id="explore-work-btn">
+              <i class="fa-solid fa-rocket"></i>
+              <span>Explore My Work</span>
+            </a>
+            <a href="#contact" class="btn-secondary-dark btn-lg" id="contact-me-btn">
+              <i class="fa-regular fa-envelope"></i>
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-val text-red">4.0<span class="metric-sub">/4.0</span></div>
+              <div class="metric-lbl">NCC Level 5 GPA</div>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <div class="metric-val text-red">2<span class="metric-sub">x</span></div>
+              <div class="metric-lbl">Honours Degrees</div>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <div class="metric-val text-red">100<span class="metric-sub">%</span></div>
+              <div class="metric-lbl">Creative Dedication</div>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <div class="metric-val text-red">1<span class="metric-sub">st</span></div>
+              <div class="metric-lbl">Visionary Burma Agency</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Avatar Card -->
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-glow-ring"></div>
+            <div class="avatar-card">
+              <div class="avatar-img-container">
+                <img src="assets/img/peter_portrait.jpg" alt="Pyae Phyo Kyaw (Peter)" class="avatar-img" id="avatar-image">
+                <div class="avatar-gradient-overlay"></div>
+              </div>
+
+              <!-- Floating Tech Badges -->
+              <div class="floating-badge badge-top-right">
+                <img src="assets/img/visionary_burma_logo.jpg" alt="Visionary Burma Logo" class="floating-badge-logo">
+                <span>Visionary Burma</span>
+              </div>
+              <div class="floating-badge badge-mid-left">
+                <i class="fa-solid fa-graduation-cap text-red"></i>
+                <span>Double Degree Finalist</span>
+              </div>
+              <div class="floating-badge badge-bottom-right">
+                <i class="fa-solid fa-wand-magic-sparkles text-red"></i>
+                <span>AI Content Creator</span>
+              </div>
+
+              <div class="avatar-footer-tag">
+                <i class="fa-solid fa-location-dot text-red"></i>
+                <span>Bangkok, Thailand</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-down-hint">
+        <a href="#about" aria-label="Scroll down">
+          <span>Explore More</span>
+          <i class="fa-solid fa-angles-down scroll-arrow"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-user-astronaut text-red"></i> BIOGRAPHY</div>
+          <h2 class="section-title">Bridging Technical Depth with <span class="highlight-red">AI-Driven Storytelling</span></h2>
+          <p class="section-subtitle">Dedicated to creating impactful, intelligence-amplified solutions that solve real-world problems.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Main Narrative Column -->
+          <div class="about-narrative-card">
+            <h3 class="narrative-heading">
+              <i class="fa-solid fa-quote-left text-red"></i>
+              Founder of Visionary Burma &amp; AI Creator
+            </h3>
+            <p class="narrative-p">
+              I am the Founder of <strong>Visionary Burma</strong> and an experienced AI Creator, currently based in Bangkok, Thailand. As a final-year student pursuing a prestigious double degree, I am completing my <strong>B.Sc. in Business Computing and Information Systems</strong> at the <em>University of Central Lancashire</em> and my <strong>Bachelor's in Digital Innovation Technology (DTI)</strong> at <em>Kasem Bundit University</em>.
+            </p>
+            <p class="narrative-p">
+              I specialize in blending a strong technical foundation in Digital Innovation Technology with a relentless passion for generative art. By leveraging my NCC Level 4 and 5 Diplomas from Strategy First University, I focus on creating impactful, AI-driven content that solves complex business challenges and pushes the boundaries of digital storytelling.
+            </p>
+
+            <!-- Language Proficiency Badges -->
+            <div class="languages-box">
+              <h4 class="languages-title"><i class="fa-solid fa-globe text-red"></i> Language Proficiencies</h4>
+              <div class="lang-grid">
+                <div class="lang-card">
+                  <div class="lang-info">
+                    <span class="lang-name">Myanmar</span>
+                    <span class="lang-level badge-red">Native</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-progress" style="width: 100%;"></div></div>
+                </div>
+                <div class="lang-card">
+                  <div class="lang-info">
+                    <span class="lang-name">English</span>
+                    <span class="lang-level badge-gray">Intermediate (B2 Professional)</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-progress" style="width: 75%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature Cards / Highlights Column -->
+          <div class="about-features-col">
+            <div class="feature-glass-card">
+              <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
+              <div class="feature-content">
+                <h4>Conversational AI Engineering</h4>
+                <p>Architecting custom agentic chatbots with multi-model orchestration using Gemini, Claude, ChatGPT, and DeepSeek.</p>
+              </div>
+            </div>
+
+            <div class="feature-glass-card">
+              <div class="feature-icon"><i class="fa-solid fa-clapperboard"></i></div>
+              <div class="feature-content">
+                <h4>Generative Cinema &amp; Ad Production</h4>
+                <p>Utilizing Kling AI and CapCut to produce immersive advertising narratives, multimedia music videos, and viral social stories.</p>
+              </div>
+            </div>
+
+            <div class="feature-glass-card">
+              <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+              <div class="feature-content">
+                <h4>Academic Excellence (4.0 GPA)</h4>
+                <p>Consistently achieving top honors with a 4.0/4.0 GPA in NCC Level 5 Diploma and high distinction in NCC Level 4 (3.87/4.0).</p>
+              </div>
+            </div>
+
+            <div class="feature-glass-card">
+              <div class="feature-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+              <div class="feature-content">
+                <h4>Strategic Workflow Integration</h4>
+                <p>Balancing technical software engineering rigor with state-of-the-art aesthetics and frictionless user experience.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-graduation-cap text-red"></i> ACADEMIC PATHWAY</div>
+          <h2 class="section-title">Education &amp; <span class="highlight-red">Diplomas</span></h2>
+          <p class="section-subtitle">Rigorous computer science, business computing, and digital innovation background.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-track"></div>
+
+          <!-- Timeline Item 1: Ongoing Double Degree -->
+          <div class="timeline-item timeline-left active-timeline">
+            <div class="timeline-dot"><i class="fa-solid fa-star"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-badge badge-ongoing">Final Year (In Progress)</div>
+              <h3 class="timeline-degree">Double Degree Scholar</h3>
+              <div class="timeline-institution">
+                <i class="fa-solid fa-building-columns text-red"></i> 
+                University of Central Lancashire (UK) &amp; Kasem Bundit University (Thailand)
+              </div>
+              <p class="timeline-desc">
+                Pursuing dual qualification: <strong>B.Sc. in Business Computing and Information Systems</strong> (UCLan UK) and <strong>Bachelor's in Digital Innovation Technology (DTI)</strong> (Kasem Bundit University, Bangkok).
+              </p>
+              <div class="timeline-tags">
+                <span class="ttag">Business Computing</span>
+                <span class="ttag">Digital Innovation (DTI)</span>
+                <span class="ttag">Information Systems</span>
+                <span class="ttag">Bangkok, TH</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: NCC Level 5 -->
+          <div class="timeline-item timeline-right">
+            <div class="timeline-dot"><i class="fa-solid fa-medal"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-header-flex">
+                <span class="timeline-year">2024 - 2025</span>
+                <span class="timeline-gpa"><i class="fa-solid fa-trophy"></i> GPA: 4.0 / 4.0 (Max Distinction)</span>
+              </div>
+              <h3 class="timeline-degree">NCC Level 5 Diploma</h3>
+              <div class="timeline-institution">
+                <i class="fa-solid fa-school text-red"></i> Strategy First University
+              </div>
+              <p class="timeline-desc">
+                Advanced studies in software development, computational paradigms, database management, and emerging digital technologies, graduating with a flawless 4.0 GPA.
+              </p>
+              <div class="timeline-tags">
+                <span class="ttag">Perfect GPA 4.0</span>
+                <span class="ttag">Strategy First</span>
+                <span class="ttag">NCC Education UK</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: NCC Level 4 -->
+          <div class="timeline-item timeline-left">
+            <div class="timeline-dot"><i class="fa-solid fa-certificate"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-header-flex">
+                <span class="timeline-year">2023 - 2024</span>
+                <span class="timeline-gpa"><i class="fa-solid fa-award"></i> GPA: 3.87 / 4.0 (High Distinction)</span>
+              </div>
+              <h3 class="timeline-degree">NCC Level 4 Diploma</h3>
+              <div class="timeline-institution">
+                <i class="fa-solid fa-school text-red"></i> Strategy First University
+              </div>
+              <p class="timeline-desc">
+                Foundational core in information technology, programming logic, web development standards, and organizational data structures.
+              </p>
+              <div class="timeline-tags">
+                <span class="ttag">GPA 3.87 / 4.0</span>
+                <span class="ttag">Computer Science Core</span>
+                <span class="ttag">Systems Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 4: GED -->
+          <div class="timeline-item timeline-right">
+            <div class="timeline-dot"><i class="fa-solid fa-check"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-header-flex">
+                <span class="timeline-year">2022 - 2023</span>
+                <span class="timeline-gpa"><i class="fa-regular fa-calendar-check"></i> Completed 30 March 2023</span>
+              </div>
+              <h3 class="timeline-degree">General Educational Development (GED)</h3>
+              <div class="timeline-institution">
+                <i class="fa-solid fa-book text-red"></i> Crown Education
+              </div>
+              <p class="timeline-desc">
+                Successfully passed all comprehensive American high school equivalency requirements, establishing early academic momentum for international university admissions.
+              </p>
+              <div class="timeline-tags">
+                <span class="ttag">GED Certified</span>
+                <span class="ttag">Crown Education</span>
+                <span class="ttag">College Preparatory</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-bolt text-red"></i> CAPABILITIES MATRIX</div>
+          <h2 class="section-title">Technical Mastery &amp; <span class="highlight-red">Soft Skills</span></h2>
+          <p class="section-subtitle">A balanced fusion of AI engineering, creative multimedia direction, and leadership execution.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="skill-tabs">
+          <button class="skill-tab active" data-filter="all">All Disciplines</button>
+          <button class="skill-tab" data-filter="ai">AI &amp; Engineering</button>
+          <button class="skill-tab" data-filter="creative">Creative &amp; Multimedia</button>
+          <button class="skill-tab" data-filter="soft">Soft Skills &amp; Leadership</button>
+        </div>
+
+        <!-- Technical Skills Grid -->
+        <div class="skills-grid" id="skills-grid">
+
+          <!-- Skill 1 -->
+          <div class="skill-card" data-category="ai">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-robot"></i></div>
+              <span class="skill-category-pill">AI Architecture</span>
+            </div>
+            <h3 class="skill-name">Conversational Engineering</h3>
+            <p class="skill-body">
+              Architecting custom chatbots and multi-turn conversational agents with prompt chain engineering, guardrails, and knowledge grounding.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Gemini</span>
+              <span>ChatGPT</span>
+              <span>Claude</span>
+              <span>DeepSeek</span>
+              <span>RAG</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Mastery &amp; Integration</span><span>95%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="skill-card" data-category="creative">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-film"></i></div>
+              <span class="skill-category-pill">Generative Cinema</span>
+            </div>
+            <h3 class="skill-name">Video &amp; Visual Production</h3>
+            <p class="skill-body">
+              Utilizing leading AI video generators including Kling AI, Higgsfield AI, Flow AI, Runway Gen-3, and Luma to produce professional story videos, high-conversion commercial advertisements, and immersive multimedia music video narratives.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Kling AI</span>
+              <span>Higgsfield AI</span>
+              <span>Flow AI</span>
+              <span>Runway Gen-3</span>
+              <span>Luma AI</span>
+              <span>Prompt Cinema</span>
+              <span>Storyboarding</span>
+              <span>VFX Rendering</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Visual Production &amp; AI Models</span><span>95%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="skill-card" data-category="creative">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-palette"></i></div>
+              <span class="skill-category-pill">Creative Design</span>
+            </div>
+            <h3 class="skill-name">Creative Design &amp; Tooling</h3>
+            <p class="skill-body">
+              Mastering Figma, Canva, and CapCut to transform complex conceptual ideas into visually compelling, professional, brand-aligned multimedia.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>CapCut</span>
+              <span>Brand Identity</span>
+              <span>Motion UI</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Design Tooling</span><span>90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="skill-card" data-category="ai">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-diagram-project"></i></div>
+              <span class="skill-category-pill">System Integration</span>
+            </div>
+            <h3 class="skill-name">Strategic AI Workflows</h3>
+            <p class="skill-body">
+              Orchestrating emerging technologies and automated creative workflows to balance technical precision with innovative aesthetics for high-yield business results.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Workflow Automation</span>
+              <span>Agentic Routing</span>
+              <span>API Pipelines</span>
+              <span>Optimization</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Workflow Architecture</span><span>94%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 94%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 5 (Soft Skill) -->
+          <div class="skill-card" data-category="soft">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-list-check"></i></div>
+              <span class="skill-category-pill">Execution</span>
+            </div>
+            <h3 class="skill-name">Project Management</h3>
+            <p class="skill-body">
+              Leading digital initiatives from inception to delivery, allocating timelines, managing client expectations, and driving milestone completion with speed.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Agile Sprints</span>
+              <span>Deliverables</span>
+              <span>Milestone Tracking</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Execution Proficiency</span><span>93%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 93%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 6 (Soft Skill) -->
+          <div class="skill-card" data-category="soft">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-users"></i></div>
+              <span class="skill-category-pill">Leadership</span>
+            </div>
+            <h3 class="skill-name">Teamwork &amp; Leadership</h3>
+            <p class="skill-body">
+              Fostering collaborative cross-functional synergy, mentoring peers, articulating strategic visions, and resolving blockers with transparent communication.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Leadership</span>
+              <span>Communication</span>
+              <span>Empathy</span>
+              <span>Team Synergy</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Team Leadership</span><span>96%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 96%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Skill 7 (Soft Skill) -->
+          <div class="skill-card" data-category="soft">
+            <div class="skill-card-top">
+              <div class="skill-icon-badge"><i class="fa-solid fa-stopwatch"></i></div>
+              <span class="skill-category-pill">Discipline</span>
+            </div>
+            <h3 class="skill-name">Time Management &amp; Critical Thinking</h3>
+            <p class="skill-body">
+              Proven ability to successfully handle double-degree academic rigor with 4.0 GPA while simultaneously founding and scaling Visionary Burma.
+            </p>
+            <div class="tech-stack-chips">
+              <span>Prioritization</span>
+              <span>Deep Work</span>
+              <span>Analytical Problem Solving</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Consistency &amp; Focus</span><span>98%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 98%;"></div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-briefcase text-red"></i> PORTFOLIO WORK</div>
+          <h2 class="section-title">Flagship <span class="highlight-red">Projects &amp; Ventures</span></h2>
+          <p class="section-subtitle">Real-world AI systems, creative studios, and commercial productions.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project Card 1: Visionary Burma -->
+          <div class="project-card featured-project">
+            <div class="project-media">
+              <img src="assets/img/visionary_burma_logo.jpg" alt="Visionary Burma Official Logo" class="project-img">
+              <div class="project-overlay">
+                <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-project-preview" title="View Visionary Burma on Facebook">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live Showcase
+                </a>
+              </div>
+              <div class="project-category-badge">Flagship Venture</div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-date"><i class="fa-regular fa-clock"></i> Active Venture</span>
+                <span class="project-role"><i class="fa-solid fa-crown text-red"></i> Founder &amp; Creative Lead</span>
+              </div>
+              <h3 class="project-title">Visionary Burma — Generative AI Storytelling &amp; Media Studio</h3>
+              <p class="project-description">
+                Visionary Burma is a cutting-edge creative initiative pioneering generative AI video narratives, high-impact commercial advertisements, and cultural digital storytelling. Founded by Peter to bridge modern generative tooling with Burmese and regional multimedia productions.
+              </p>
+
+              <div class="project-tags">
+                <span class="ptag">Kling AI</span>
+                <span class="ptag">Generative Video</span>
+                <span class="ptag">Commercial Advertising</span>
+                <span class="ptag">Storyboarding</span>
+                <span class="ptag">CapCut Pro</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-primary-glow btn-sm">
+                  <span>Visit Visionary Burma</span>
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <button class="btn-secondary-dark btn-sm view-details-btn" data-project="visionary">
+                  <i class="fa-solid fa-circle-info"></i> Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2: AI Conversational Architecture -->
+          <div class="project-card">
+            <div class="project-media">
+              <img src="assets/img/ai_architecture.jpg" alt="Conversational AI Architecture Multi-LLM" class="project-img">
+              <div class="project-overlay">
+                <button class="btn-project-preview view-details-btn" data-project="architecture">
+                  <i class="fa-solid fa-eye"></i> View Architecture
+                </button>
+              </div>
+              <div class="project-category-badge">AI Architecture</div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-date"><i class="fa-regular fa-clock"></i> AI System</span>
+                <span class="project-role"><i class="fa-solid fa-code text-red"></i> Prompt &amp; Systems Architect</span>
+              </div>
+              <h3 class="project-title">Multi-Model Conversational AI Router &amp; Chatbot Pipeline</h3>
+              <p class="project-description">
+                Architecting intelligent query routers orchestrating responses across Google Gemini, OpenAI ChatGPT, Anthropic Claude, and DeepSeek with automated fallback and domain-specific knowledge injection.
+              </p>
+
+              <div class="project-tags">
+                <span class="ptag">Gemini</span>
+                <span class="ptag">Claude</span>
+                <span class="ptag">ChatGPT</span>
+                <span class="ptag">DeepSeek</span>
+                <span class="ptag">RAG Architecture</span>
+              </div>
+
+              <div class="project-footer">
+                <button class="btn-primary-glow btn-sm view-details-btn" data-project="architecture">
+                  <span>Explore Workflow</span>
+                  <i class="fa-solid fa-diagram-project"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Kling AI Generative Film Studio -->
+          <div class="project-card">
+            <div class="project-media">
+              <img src="assets/img/kling_video.jpg" alt="Kling AI Video & Visual Production Showcase" class="project-img">
+              <div class="project-overlay">
+                <button class="btn-project-preview view-details-btn" data-project="kling">
+                  <i class="fa-solid fa-play"></i> Watch Production Reel
+                </button>
+              </div>
+              <div class="project-category-badge">Visual Production</div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-date"><i class="fa-regular fa-clock"></i> Creative Production</span>
+                <span class="project-role"><i class="fa-solid fa-clapperboard text-red"></i> AI Content Creator &amp; Prompt Director</span>
+              </div>
+              <h3 class="project-title">Multi-Model AI Video &amp; Cinema Production Pipeline</h3>
+              <p class="project-description">
+                High-conversion AI commercials and immersive music videos engineered across Kling AI, Higgsfield AI, Flow AI, Runway, and Luma, synchronized with audio waveforms and timeline compositing in CapCut and Figma.
+              </p>
+
+              <div class="project-tags">
+                <span class="ptag">Kling AI</span>
+                <span class="ptag">Higgsfield AI</span>
+                <span class="ptag">Flow AI</span>
+                <span class="ptag">Runway</span>
+                <span class="ptag">Luma AI</span>
+                <span class="ptag">Commercial Ads</span>
+                <span class="ptag">CapCut Pro</span>
+              </div>
+
+              <div class="project-footer">
+                <button class="btn-primary-glow btn-sm view-details-btn" data-project="kling">
+                  <span>View Production Suite</span>
+                  <i class="fa-solid fa-film"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AI AGENT SIMULATOR SECTION -->
+    <section class="section chat-demo-section" id="interactive-chat">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-comments text-red"></i> LIVE DEMO</div>
+          <h2 class="section-title">Interact with <span class="highlight-red">Peter's AI Persona</span></h2>
+          <p class="section-subtitle">Test Peter's conversational engineering live. Ask questions about his background, skills, or projects.</p>
+        </div>
+
+        <div class="chat-terminal-container">
+          <!-- Terminal Header -->
+          <div class="chat-terminal-header">
+            <div class="terminal-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="terminal-title">
+              <i class="fa-solid fa-robot text-red"></i> PPK-AI-ORCHESTRATOR // MODEL: GEMINI-HYBRID // STATUS: ONLINE
+            </div>
+            <div class="terminal-status-pill">
+              <span class="pulse-indicator"></span> 48ms Latency
+            </div>
+          </div>
+
+          <!-- Chat Window -->
+          <div class="chat-messages-box" id="chat-messages">
+            <div class="chat-msg ai-msg">
+              <div class="chat-avatar"><i class="fa-solid fa-robot"></i></div>
+              <div class="chat-bubble">
+                <p>Hello! I am Peter's AI Representative. You can ask me about his <strong>Double Degree</strong>, his venture <strong>Visionary Burma</strong>, his <strong>4.0 GPA</strong>, or his <strong>Kling AI &amp; Chatbot architecture</strong> expertise!</p>
+                <div class="quick-prompts">
+                  <button class="quick-prompt-btn" data-prompt="What is Peter's educational background?">🎓 Education &amp; GPA</button>
+                  <button class="quick-prompt-btn" data-prompt="Tell me about Visionary Burma and his AI video work">🎬 Visionary Burma &amp; Kling AI</button>
+                  <button class="quick-prompt-btn" data-prompt="Which AI models and technical tools does he master?">🤖 AI Models &amp; Skills</button>
+                  <button class="quick-prompt-btn" data-prompt="How can I contact or hire Peter?">📬 Contact &amp; Availability</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat Input -->
+          <form class="chat-input-bar" id="chat-form">
+            <input type="text" id="chat-input" placeholder="Type a question (e.g. 'Tell me about Peter's degrees')..." autocomplete="off" required>
+            <button type="submit" class="btn-chat-send" id="chat-send-btn" aria-label="Send message">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-paper-plane text-red"></i> GET IN TOUCH</div>
+          <h2 class="section-title">Let's Build Something <span class="highlight-red">Extraordinary</span></h2>
+          <p class="section-subtitle">Open for AI consulting, creative generative productions, and technical collaboration.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-cards-col">
+
+            <!-- Phone Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-item-details">
+                <span class="contact-item-label">Direct Phone / WhatsApp</span>
+                <a href="tel:+66987959883" class="contact-item-value">+66 98 795 9883</a>
+              </div>
+              <button class="copy-btn" data-copy="+66987959883" title="Copy Phone Number">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Email Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-item-details">
+                <span class="contact-item-label">Official Email</span>
+                <a href="mailto:pyae782003@gmail.com" class="contact-item-value">pyae782003@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="pyae782003@gmail.com" title="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Telegram Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-brands fa-telegram"></i></div>
+              <div class="contact-item-details">
+                <span class="contact-item-label">Telegram Direct</span>
+                <a href="https://t.me/Pyae_Phyo_2003" target="_blank" rel="noopener noreferrer" class="contact-item-value">@Pyae_Phyo_2003</a>
+              </div>
+              <a href="https://t.me/Pyae_Phyo_2003" target="_blank" rel="noopener noreferrer" class="copy-btn" title="Open Telegram">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <!-- Location Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-item-details">
+                <span class="contact-item-label">Current Residence &amp; Campus</span>
+                <span class="contact-item-value">Kasem Bundit University Dormitory, Minburi, Bangkok, Thailand</span>
+              </div>
+              <button class="copy-btn" data-copy="Kasem Bundit University Dormitory, Minburi, Bangkok, Thailand" title="Copy Address">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Project Link Card -->
+            <div class="contact-item-card highlight-card">
+              <div class="contact-item-icon"><i class="fa-brands fa-facebook"></i></div>
+              <div class="contact-item-details">
+                <span class="contact-item-label">Project Showcase</span>
+                <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="contact-item-value">Visionary Burma Community</a>
+              </div>
+              <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="copy-btn" title="Visit Page">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Contact Interactive Form -->
+          <div class="contact-form-col">
+            <div class="form-container">
+              <h3 class="form-title"><i class="fa-solid fa-paper-plane text-red"></i> Send Peter a Direct Message</h3>
+              <p class="form-subtitle">Have a project, commercial video idea, or collaboration in mind? Leave a message below.</p>
+
+              <form id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-name">Your Full Name</label>
+                    <input type="text" id="contact-name" placeholder="John Doe" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-email">Your Email Address</label>
+                    <input type="email" id="contact-email" placeholder="john@company.com" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Topic / Interest</label>
+                  <select id="contact-subject">
+                    <option value="AI Video Production">AI Video &amp; Kling AI Storytelling</option>
+                    <option value="Chatbot & Conversational Architecture">Conversational AI &amp; Chatbot Architecture</option>
+                    <option value="Visionary Burma Collaboration">Visionary Burma Partnership</option>
+                    <option value="Academic or Research">Academic or Degree Research</option>
+                    <option value="General Inquiry">General Friendly Hello</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Your Message</label>
+                  <textarea id="contact-message" rows="5" placeholder="Share details about your vision, timeline, or question..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary-glow btn-block" id="form-submit-btn">
+                  <span>Send Message Directly</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-header">
+            <span class="logo-bracket">[</span>
+            <span class="logo-name">PPK</span>
+            <span class="logo-bracket">]</span>
+            <span class="logo-alias">PETER</span>
+            <img src="assets/img/visionary_burma_logo.jpg" alt="Visionary Burma Logo" class="footer-vb-logo">
+          </div>
+          <p class="footer-bio">
+            Pyae Phyo Kyaw (Peter) — Founder of Visionary Burma, AI Creator, and Double Degree Scholar in Bangkok, Thailand.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="footer-nav-col">
+            <h4>Quick Links</h4>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Contact</h4>
+            <a href="mailto:pyae782003@gmail.com">pyae782003@gmail.com</a>
+            <a href="tel:+66987959883">+66 98 795 9883</a>
+            <a href="https://t.me/Pyae_Phyo_2003">@Pyae_Phyo_2003</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pyae Phyo Kyaw (Peter). All rights reserved.</p>
+        <p class="theme-credits">Designed with Dark, Crimson Red &amp; Pure White Aesthetics.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <i class="fa-solid fa-angle-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CV MODAL (FULL CV MATCHING ORIGINAL DOCUMENT) -->
+  <div class="modal-backdrop" id="cv-modal">
+    <div class="modal-window cv-modal-window">
+      <div class="modal-header">
+        <div class="modal-title">
+          <i class="fa-solid fa-file-invoice text-red"></i> Curriculum Vitae — Pyae Phyo Kyaw (Peter)
+        </div>
+        <div class="modal-actions">
+          <a href="assets/cv/Pyae_Phyo_Kyaw_Peter_CV.pdf" download="Pyae_Phyo_Kyaw_Peter_CV.pdf" class="btn-modal-action" id="modal-download-cv-btn" title="Download Official CV PDF">
+            <i class="fa-solid fa-file-arrow-down"></i> Download PDF
+          </a>
+          <button class="btn-modal-action" id="print-cv-btn" title="Print / Save PDF">
+            <i class="fa-solid fa-print"></i> Print
+          </button>
+          <button class="btn-modal-close" id="close-cv-btn" title="Close modal">&times;</button>
+        </div>
+      </div>
+
+      <div class="modal-body cv-paper" id="cv-paper">
+        <!-- Exact reproduction of CV with Dark/Red/White theme -->
+        <div class="cv-layout">
+          <!-- Left Column of CV -->
+          <aside class="cv-sidebar">
+            <div class="cv-avatar-wrap">
+              <img src="assets/img/peter_headshot.jpg" alt="Pyae Phyo Kyaw (Peter)" class="cv-avatar-img">
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">CONTACT</h3>
+              <ul class="cv-contact-list">
+                <li>
+                  <i class="fa-solid fa-phone"></i>
+                  <span>+66987959883</span>
+                </li>
+                <li>
+                  <i class="fa-regular fa-envelope"></i>
+                  <span>pyae782003@gmail.com</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Kasem Bundit University Dormitory, Minburi, Bangkok</span>
+                </li>
+                <li>
+                  <i class="fa-brands fa-telegram"></i>
+                  <span>@Pyae_Phyo_2003</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">EDUCATION</h3>
+              
+              <div class="cv-edu-item">
+                <span class="cv-year">2022 - 2023</span>
+                <strong class="cv-school">CROWN EDUCATION</strong>
+                <p>General Educational Development (GED)</p>
+                <small>Completed on 30 March 2023</small>
+              </div>
+
+              <div class="cv-edu-item">
+                <span class="cv-year">2023 - 2024</span>
+                <strong class="cv-school">STRATEGY FIRST UNIVERSITY</strong>
+                <p>NCC Level 4 Diploma</p>
+                <small>GPA: 3.87 / 4.0</small>
+              </div>
+
+              <div class="cv-edu-item">
+                <span class="cv-year">2024 - 2025</span>
+                <strong class="cv-school">STRATEGY FIRST UNIVERSITY</strong>
+                <p>NCC Level 5 Diploma</p>
+                <small>GPA: 4.0 / 4.0</small>
+              </div>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">LANGUAGES</h3>
+              <ul class="cv-list">
+                <li>Myanmar (Native)</li>
+                <li>English (Intermediate)</li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Right Column of CV -->
+          <main class="cv-main">
+            <div class="cv-header-block">
+              <h1 class="cv-name">PYAE PHYO KYAW</h1>
+              <h2 class="cv-subname">PETER</h2>
+              <div class="cv-divider-red"></div>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">ABOUT ME</h3>
+              <p class="cv-text">
+                I am the Founder of Visionary Burma and an experienced AI Content Creator, currently based in Bangkok, Thailand. As a final-year student pursuing a double degree, I am completing my B.Sc. in Business Computing and Information Systems at the University of Central Lancashire and my Bachelor's in Digital Innovation Technology (DTI) at Kasem Bundit University.
+              </p>
+              <p class="cv-text">
+                I specialize in blending a strong technical foundation in Digital Innovation Technology with a passion for generative art. By leveraging my NCC Level 4 and 5 Diplomas from Strategy First University, I focus on creating impactful, AI-driven content that solves complex business challenges and pushes the boundaries of digital storytelling.
+              </p>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">SKILLS</h3>
+              
+              <h4 class="cv-subtitle">Technical Skills</h4>
+              <ul class="cv-skill-bullets">
+                <li>
+                  <strong>AI Architecture &amp; Conversational Engineering</strong>
+                  <p>Architecting custom chatbots using Gemini, ChatGPT, Claude, and DeepSeek for seamless user interaction and automation.</p>
+                </li>
+                <li>
+                  <strong>Generative Video &amp; Visual Production</strong>
+                  <p>Utilizing Kling AI, Higgsfield AI, and Flow AI to produce professional story videos, high-conversion advertisements, and immersive multimedia music video narratives.</p>
+                </li>
+                <li>
+                  <strong>Creative Design &amp; Multimedia Tooling</strong>
+                  <p>Mastering Figma, Canva, and CapCut to transform complex conceptual ideas into visually compelling and professional designs.</p>
+                </li>
+                <li>
+                  <strong>Strategic AI Integration &amp; Workflows</strong>
+                  <p>Orchestrating emerging technologies and creative workflows to balance technical precision with innovative aesthetics for impactful results.</p>
+                </li>
+              </ul>
+
+              <h4 class="cv-subtitle">Soft Skills</h4>
+              <ul class="cv-soft-bullets">
+                <li>Project Management</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+                <li>Leadership</li>
+                <li>Effective Communication</li>
+                <li>Critical Thinking</li>
+              </ul>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">MY PROJECT</h3>
+              <div class="cv-project-box">
+                <img src="assets/img/visionary_burma_logo.jpg" alt="Visionary Burma Logo" class="cv-project-logo">
+                <div class="cv-project-text">
+                  <strong class="cv-project-name">Visionary Burma</strong>
+                  <p class="cv-project-desc">AI Storytelling &amp; Generative Video Agency</p>
+                  <a href="https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="cv-project-link">
+                    https://www.facebook.com/share/17mA1J8m3J/?mibextid=wwXIfr
+                  </a>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title" id="modal-project-title">Project Details</div>
+        <button class="btn-modal-close" id="close-project-btn">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-project-content">
+        <!-- Injected via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Box -->
+  <div class="toast-notification" id="toast">
+    <i class="fa-solid fa-circle-check text-red"></i>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- LIVE FUNNY DOG COMPANION -->
+  <div id="eagle-pet-container" class="eagle-pet-container dog-pet-container" aria-hidden="true">
+    <div id="eagle-pet" class="soaring-eagle funny-dog" title="Click to pet or make the dog do a happy backflip! 🐶" role="button" tabindex="0">
+      <div class="eagle-speech dog-speech" id="eagle-speech">Bork! 🐶 Woof woof! Out on a nice funny walk! 🐾✨</div>
+      
+      <div class="eagle-flight-wrapper dog-flight-wrapper">
+        <svg class="eagle-svg dog-svg" viewBox="0 0 140 100" width="130" height="92" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Golden coat gradient -->
+            <linearGradient id="dog-fur-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fbbf24" />
+              <stop offset="60%" stop-color="#f59e0b" />
+              <stop offset="100%" stop-color="#d97706" />
+            </linearGradient>
+            <linearGradient id="dog-ear-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#d97706" />
+              <stop offset="100%" stop-color="#9a3412" />
+            </linearGradient>
+            <linearGradient id="dog-tongue-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#fb7185" />
+              <stop offset="100%" stop-color="#e11d48" />
+            </linearGradient>
+            <filter id="dog-glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#f59e0b" flood-opacity="0.45" />
+            </filter>
+          </defs>
+
+          <!-- Happy Wagging Tail (Background) -->
+          <g class="dog-tail-group">
+            <path class="dog-tail" d="M 28 52 C 16 46 2 34 6 20 C 10 16 18 20 16 30 C 14 38 22 46 30 50 Z" fill="#d97706" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M 6 20 C 10 16 18 20 16 30 C 12 26 9 23 6 20 Z" fill="#fffbeb" />
+          </g>
+
+          <!-- Back/Far Walking Legs (with cute paws) -->
+          <g class="dog-legs-back">
+            <!-- Far Hind Leg -->
+            <g class="dog-leg-wrap dog-leg-back-hind">
+              <rect x="34" y="60" width="11" height="26" rx="5.5" fill="#d97706" stroke="#b45309" stroke-width="1.2" />
+              <ellipse cx="39.5" cy="86" rx="7.5" ry="4" fill="#fde68a" stroke="#b45309" stroke-width="1" />
+            </g>
+            <!-- Far Front Leg -->
+            <g class="dog-leg-wrap dog-leg-back-front">
+              <rect x="74" y="60" width="11" height="26" rx="5.5" fill="#d97706" stroke="#b45309" stroke-width="1.2" />
+              <ellipse cx="79.5" cy="86" rx="7.5" ry="4" fill="#fde68a" stroke="#b45309" stroke-width="1" />
+            </g>
+          </g>
+
+          <!-- Chubby Body & Collar Group -->
+          <g class="dog-body-group" filter="url(#dog-glow)">
+            <!-- Chubby Body -->
+            <ellipse cx="60" cy="54" rx="36" ry="24" fill="url(#dog-fur-grad)" stroke="#b45309" stroke-width="1.8" />
+            
+            <!-- Cream Belly Patch -->
+            <path d="M 42 60 C 50 70 72 70 82 58 C 74 52 50 52 42 60 Z" fill="#fffbeb" opacity="0.9" />
+
+            <!-- Red Collar with Golden Bone Charm -->
+            <path d="M 80 42 C 84 46 86 56 80 62 C 84 63 88 61 90 56 C 92 48 88 43 80 42 Z" fill="#ff2442" stroke="#b80c25" stroke-width="1.2" />
+            <circle cx="85" cy="58" r="4.5" fill="#fbbf24" stroke="#d97706" stroke-width="1" />
+            <path d="M 83 57 Q 85 55 87 57 Q 85 59 83 57 Z" fill="#ffffff" />
+          </g>
+
+          <!-- Front/Near Walking Legs (with cute paws) -->
+          <g class="dog-legs-front">
+            <!-- Front Hind Leg -->
+            <g class="dog-leg-wrap dog-leg-front-hind">
+              <rect x="42" y="64" width="12" height="26" rx="6" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+              <ellipse cx="48" cy="90" rx="8" ry="4.5" fill="#fef3c7" stroke="#b45309" stroke-width="1" />
+            </g>
+            
+            <!-- Front Front Leg -->
+            <g class="dog-leg-wrap dog-leg-front-front">
+              <rect x="76" y="64" width="12" height="26" rx="6" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+              <ellipse cx="82" cy="90" rx="8" ry="4.5" fill="#fef3c7" stroke="#b45309" stroke-width="1" />
+            </g>
+          </g>
+
+          <!-- Derpy Happy Dog Head -->
+          <g class="dog-head-group">
+            <!-- Head Base -->
+            <ellipse cx="98" cy="38" rx="22" ry="20" fill="url(#dog-fur-grad)" stroke="#b45309" stroke-width="1.8" />
+            
+            <!-- White Muzzle -->
+            <ellipse cx="108" cy="44" rx="13" ry="11" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" />
+            
+            <!-- Shiny Cute Nose -->
+            <ellipse cx="118" cy="41" rx="5" ry="3.8" fill="#1e1b4b" />
+            <ellipse cx="116.5" cy="39.5" rx="1.6" ry="1" fill="#ffffff" />
+
+            <!-- Happy Open Smile -->
+            <path class="dog-mouth" d="M 108 46 Q 115 54 122 47" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" />
+
+            <!-- Funny Wagging/Panting Pink Tongue -->
+            <g class="dog-tongue-group">
+              <path class="dog-tongue" d="M 112 50 C 112 63 121 65 122 57 C 123 52 119 48 112 50 Z" fill="url(#dog-tongue-grad)" stroke="#be123c" stroke-width="1.2" />
+              <line x1="116" y1="51" x2="117" y2="60" stroke="#9f1239" stroke-width="0.8" />
+            </g>
+
+            <!-- Derpy Happy Eyes -->
+            <!-- Far Eye -->
+            <circle cx="94" cy="32" r="5" fill="#ffffff" stroke="#78350f" stroke-width="1.2" />
+            <circle cx="95.5" cy="32" r="2.8" fill="#1e1b4b" />
+            <circle cx="96.5" cy="31" r="1.1" fill="#ffffff" />
+            <path d="M 91 25 Q 95 23 99 26" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" />
+
+            <!-- Near Eye -->
+            <circle cx="107" cy="32" r="5.5" fill="#ffffff" stroke="#78350f" stroke-width="1.2" />
+            <circle cx="109" cy="32" r="3" fill="#1e1b4b" />
+            <circle cx="110.2" cy="30.8" r="1.2" fill="#ffffff" />
+            <path d="M 104 24 Q 109 22 113 25" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" />
+
+            <!-- Cheerful Cheek Blush -->
+            <ellipse cx="98" cy="45" rx="4" ry="2.5" fill="#f43f5e" opacity="0.45" />
+
+            <!-- Bouncy Floppy Ear -->
+            <g class="dog-ear-group">
+              <path class="dog-ear" d="M 88 24 C 84 10 68 8 70 22 C 72 34 84 38 88 28 Z" fill="url(#dog-ear-grad)" stroke="#78350f" stroke-width="1.5" />
+              <path d="M 84 22 C 80 14 74 14 76 22 C 78 28 82 30 84 22 Z" fill="#fed7aa" opacity="0.6" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Funny Dog Toggle Button -->
+  <button id="eagle-toggle-btn" class="eagle-toggle-btn dog-toggle-btn" title="Click to toggle funny dog! 🐶" aria-label="Toggle funny dog">
+    <span class="eagle-btn-pulse dog-btn-pulse"></span>
+    <div class="eagle-btn-avatar dog-btn-avatar">
+      <span class="eagle-btn-icon dog-btn-icon">🐶</span>
+    </div>
+    <span class="eagle-btn-tooltip dog-btn-tooltip" id="eagle-btn-tooltip">Click to walk the funny dog!</span>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
